@@ -1,11 +1,10 @@
-
 streamlit
 pandas
 numpy
 matplotlib
 seaborn
 plotly
-scikit-learn
+scikit-learn==1.9.0
 xgboost
 joblib
 mysql-connector-python
